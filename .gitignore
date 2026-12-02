@@ -1,0 +1,16 @@
+# Compiled Java class files
+*.class
+
+# Log files
+*.log
+
+# VS Code Code Runner temporary file
+tempCodeRunnerFile.java
+
+# IDE and editor folders
+.idea/
+.vscode/
+
+# Build output directories
+bin/
+out/
