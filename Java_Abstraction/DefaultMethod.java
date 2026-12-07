@@ -1,0 +1,23 @@
+package Java_Abstraction;
+
+// Default Method in Java Interface
+interface Animal {
+
+    default void sound() {
+        System.out.println("Animal makes sound");
+    }
+}
+
+class Dog implements Animal {
+}
+
+public class DefaultMethod {
+
+    public static void main(String[] args) {
+
+        Dog d = new Dog();
+
+        d.sound();
+
+    }
+}

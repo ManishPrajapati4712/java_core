@@ -8,10 +8,10 @@ This repository contains beginner-friendly Java programs written while learning 
 
 This repository was created to practice and organize fundamental Java programming concepts in one place. A beginner can use these examples to:
 
-- Understand Java syntax, variables, and data types
+- Understand Java syntax, variables, data types, arrays, strings, and regular expressions
 - Learn decision-making with conditional statements
 - Practice writing loops and simple number/pattern programs
-- Learn Object-Oriented Programming (OOP) concepts from basic classes and methods to inheritance and composition
+- Learn Object-Oriented Programming (OOP) concepts including classes, inheritance, encapsulation, polymorphism, abstraction, interfaces, and packages
 
 ## Technologies Used
 
@@ -26,6 +26,39 @@ java_core/
 ├── README.md
 ├── example.java
 ├── simple.java
+├── Java_Abstraction/
+│   ├── AbstractClass.java
+│   ├── AbstractionExample.java
+│   ├── AbstractVsInterface.java
+│   ├── DefaultMethod.java
+│   ├── InterfaceExample.java
+│   ├── InterfaceVariable.java
+│   ├── MultipleInheritance.java
+│   ├── PrivateInterfaceMethod.java
+│   └── StaticInterface.java
+├── Java_Array/
+│   └── Main.java
+├── Java_Encapulation/
+│   └── encapulation.java
+├── Java_Regexp/
+│   └── Main.java
+├── Java_string/
+│   └── Main.java
+├── java_Encapsulation/
+│   ├── BuiltInPackage.java
+│   ├── Encapsulation.java
+│   ├── Main.java
+│   └── Student.java
+├── java_Polymorphism/
+│   ├── CovariantReturnType.java
+│   ├── DynamicBinding.java
+│   ├── FinalKeyword.java
+│   ├── InstanceInitializerBlock.java
+│   ├── InstanceofOperator.java
+│   ├── MethodOverloading.java
+│   ├── MethodOverriding.java
+│   ├── RuntimePolymorphism.java
+│   └── SuperKeyword.java
 ├── java_control/
 │   ├── example1.java
 │   ├── example2.java
@@ -119,6 +152,32 @@ java_core/
 | `example29.java` | `java_oops/` | Aggregation (HAS-A Relationship) | Models a `College` having a `Teacher` passed from outside, demonstrating weak HAS-A ownership (aggregation). |
 | `example30.java` | `java_oops/` | Composition (Strong HAS-A Relationship) | Models a `House` creating and owning its own `Room` inside its constructor, demonstrating strong ownership (composition). |
 | `Main.java` | `java_oops/` | Real-World OOP Mini Example | Combines `static` variable, aggregation (`Employee` has a `Department`), inheritance (`Manager extends Employee`), and `super(...)` in an Employee Management example. |
+| `Main.java` | `Java_Array/` | Arrays (Max & Min) | Traverses an integer array (`{10, 25, 5, 40, 15}`) using a `for` loop to find and print the maximum and minimum values. |
+| `Main.java` | `Java_string/` | Strings & Character Counting | Loops through `"Hello Java 123"` using `charAt()` and `Character.toLowerCase()` to count vowels, consonants, digits, and spaces. |
+| `Main.java` | `Java_Regexp/` | Regular Expressions | Uses `String.matches()` with regex patterns to validate a password and an email address. |
+| `encapulation.java` | `Java_Encapulation/` | Encapsulation & Validation | Defines a class with `private` fields (`id`, `name`, `marks`), a constructor, getters, a validated `setMarks()` method, and `displayDetails()`. |
+| `BuiltInPackage.java` | `java_Encapsulation/` | Built-In Package (`Scanner`) | Imports `java.util.Scanner` to read a user's name from the console and print a greeting. |
+| `Encapsulation.java` | `java_Encapsulation/` | Encapsulation (Getters & Setters) | Demonstrates hiding `Student` fields (`id`, `name`) as `private` and accessing them via `setId()`, `getId()`, `setName()`, and `getName()`. |
+| `Student.java` | `java_Encapsulation/` | User-Defined Package Class | Defines a `public class Student` inside `package java_Encapsulation` with a `display()` method for use from another class. |
+| `Main.java` | `java_Encapsulation/` | Importing User-Defined Package | Imports `java_Encapsulation.Student`, creates a `Student` object, and calls `display()`. |
+| `MethodOverloading.java` | `java_Polymorphism/` | Compile-Time Polymorphism | Demonstrates method overloading in `Calculator` with multiple `add()` methods differing in parameter count and data type. |
+| `MethodOverriding.java` | `java_Polymorphism/` | Method Overriding (`@Override`) | Demonstrates subclass `Dog` overriding the `sound()` method of parent class `Animal`. |
+| `RuntimePolymorphism.java` | `java_Polymorphism/` | Runtime Polymorphism | Uses a parent `Animal` reference to hold `Dog` and `Cat` objects and invoke their overridden `sound()` methods at runtime. |
+| `DynamicBinding.java` | `java_Polymorphism/` | Dynamic Binding | Shows runtime method dispatch where `Parent p = new Child()` calls the overridden `Child.show()` method. |
+| `CovariantReturnType.java` | `java_Polymorphism/` | Covariant Return Type | Demonstrates overriding `Animal getAnimal()` in `Dog` with a more specific return type (`Dog`). |
+| `SuperKeyword.java` | `java_Polymorphism/` | `super` Keyword | Shows `super()`, `super.name`, and `super.sound()` in `Dog` to access the parent `Animal` constructor, variable, and method. |
+| `FinalKeyword.java` | `java_Polymorphism/` | `final` Keyword | Demonstrates `final class`, `final` variable, and `final` method to prevent inheritance, reassignment, and overriding. |
+| `InstanceInitializerBlock.java` | `java_Polymorphism/` | Instance Initializer Block | Shows an instance initializer block `{ ... }` running before the constructor when a `Student` object is created. |
+| `InstanceofOperator.java` | `java_Polymorphism/` | `instanceof` Operator | Checks object types at runtime against `Dog`, `Animal`, and `Object` using `instanceof`. |
+| `AbstractClass.java` | `Java_Abstraction/` | Abstract Class | Defines an abstract class `Animal` with a constructor, abstract `sound()` method, and concrete `eat()` method implemented by `Dog`. |
+| `AbstractionExample.java` | `Java_Abstraction/` | Abstraction (`ATM` Example) | Models an abstract `ATM` class with an abstract `withdraw()` method implemented by `SBI` and a concrete `checkBalance()` method. |
+| `InterfaceExample.java` | `Java_Abstraction/` | Interfaces (`implements`) | Defines an `Animal` interface with `sound()` and `eat()` methods implemented by `Dog`. |
+| `AbstractVsInterface.java` | `Java_Abstraction/` | Abstract Class + Interface | Shows a `Car` class extending abstract class `Vehicle` while also implementing the `MusicSystem` interface. |
+| `MultipleInheritance.java` | `Java_Abstraction/` | Multiple Inheritance via Interfaces | Demonstrates `Child` implementing both `Father` and `Mother` interfaces to achieve multiple inheritance. |
+| `DefaultMethod.java` | `Java_Abstraction/` | Interface `default` Method | Shows a `default` method with a body inside an interface (`Animal`) inherited directly by `Dog`. |
+| `StaticInterface.java` | `Java_Abstraction/` | Interface `static` Method | Defines a `static void add()` method in `Calculator` interface and calls it via `Calculator.add()`. |
+| `PrivateInterfaceMethod.java` | `Java_Abstraction/` | Interface `private` Method | Shows a `private` helper method inside `Message` interface called by a `default` method `show()`. |
+| `InterfaceVariable.java` | `Java_Abstraction/` | Interface Variables | Demonstrates accessing an interface constant (`College.fees`), which is implicitly `public`, `static`, and `final`. |
 
 ## Topics Covered
 
@@ -146,16 +205,24 @@ java_core/
 - Nested `for` loops (star pattern printing)
 - `break` statement
 
+### Arrays, Strings & Regular Expressions
+- 1D array traversal, finding minimum and maximum values (`Java_Array/`)
+- String character inspection (`charAt`, `indexOf`, `Character.toLowerCase`) (`Java_string/`)
+- Regular expression validation using `String.matches()` (`Java_Regexp/`)
+
 ### Object-Oriented Programming (OOP)
 - Classes and objects (single and multiple objects)
 - Methods (without parameters, with parameters, with return values)
-- Method overloading
+- Method overloading and overriding (`@Override`)
 - Constructors (default, no-argument, parameterized, overloading, constructor chaining)
 - `static` variables, methods, and blocks
 - `this` keyword (variable shadowing, method call, constructor call, passing/returning current object)
 - Inheritance (single, multilevel, hierarchical)
 - `super` keyword (parent variable, parent method, `super()` constructor call)
 - Relationships: IS-A (`extends`, `instanceof`) and HAS-A (Aggregation and Composition)
+- Encapsulation (`private` fields, getters/setters, validation) and Java packages (built-in and user-defined)
+- Polymorphism (compile-time, runtime, dynamic binding, covariant return type, `final` keyword, instance initializer block)
+- Abstraction and Interfaces (`abstract` classes, `implements`, multiple inheritance, `default`, `static`, and `private` interface methods, interface variables)
 
 ## How to Run the Programs
 
@@ -176,7 +243,7 @@ Open the `java_core` folder in **Visual Studio Code** (with the Extension Pack f
 ### 4. Compile and Run a Program
 Open a terminal inside the **root folder** (`java_core/`).
 
-> **Important Note:** Many files in `java_oops/` are independent learning examples that define helper classes with the same name (such as `Student`, `Calculator`, `Animal`, `Parent`, and `Child`) inside the same `java_oops` package. Because of this, you should compile and run files **individually** rather than compiling all files in `java_oops/` at once.
+> **Important Note:** Many files in `java_oops/`, `java_Polymorphism/`, `Java_Abstraction/`, and `java_Encapsulation/` are independent learning examples that define helper classes with the same name (such as `Student`, `Calculator`, `Animal`, `Dog`, `Parent`, and `Child`) inside the same package. Because of this, you should compile and run files **individually** rather than compiling all files in a folder at once. (For `java_Encapsulation/Main.java`, compile and run it from the root folder as a non-packaged file: `javac -d bin java_Encapsulation/Main.java` and `java -cp bin Main`.)
 
 #### Example 1: Running a root-level file (no package)
 ```bash
@@ -232,6 +299,19 @@ If you are following this repository as a beginner, go in this order:
    - `example24.java` – `example26.java` — Uses of the `super` keyword
    - `example27.java` – `example30.java` — IS-A (`extends`, `instanceof`) and HAS-A (Aggregation, Composition)
    - `Main.java` — Combined real-world Employee Management example
+5. **Encapsulation & Packages (`java_Encapsulation/`, `Java_Encapulation/`)**
+   - `Encapsulation.java`, `Java_Encapulation/encapulation.java` — Private fields, getters/setters, and validation
+   - `BuiltInPackage.java`, `Student.java`, `Main.java` — Built-in and user-defined packages
+6. **Polymorphism (`java_Polymorphism/`)**
+   - `MethodOverloading.java`, `MethodOverriding.java` — Compile-time and override basics
+   - `RuntimePolymorphism.java`, `DynamicBinding.java`, `CovariantReturnType.java` — Runtime dispatch
+   - `SuperKeyword.java`, `FinalKeyword.java`, `InstanceInitializerBlock.java`, `InstanceofOperator.java` — Related OOP keywords & blocks
+7. **Abstraction & Interfaces (`Java_Abstraction/`)**
+   - `AbstractClass.java`, `AbstractionExample.java` — Abstract classes
+   - `InterfaceExample.java`, `AbstractVsInterface.java`, `MultipleInheritance.java` — Interfaces and multiple inheritance
+   - `DefaultMethod.java`, `StaticInterface.java`, `PrivateInterfaceMethod.java`, `InterfaceVariable.java` — Modern interface features
+8. **Arrays, Strings & Regex (`Java_Array/`, `Java_string/`, `Java_Regexp/`)**
+   - `Java_Array/Main.java` -> `Java_string/Main.java` -> `Java_Regexp/Main.java`
 
 ## Author
 
